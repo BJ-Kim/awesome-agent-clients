@@ -149,6 +149,7 @@
 - [Termexo](https://github.com/gemron/Termexo) — Local desktop workbench for running coding agents in real terminals, monitoring activity, resuming sessions, and operating terminals through MCP.
 - [Mixdog](https://github.com/tribgames/mixdog) — Open-source desktop coding-agent workbench with a Rust core where a lead model plans and subagents handle search, edits, and review across multiple providers, plus Antigravity via ACP, with an integrated editor, terminals, Git, and code graph
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
+- [Shabash](https://shaba.sh/) — macOS app that tracks the Claude Code, Codex and Cursor chats you already run, waiting ones first, with a checklist per task and a warning when a teammate's agent changes the same files
 
 ## Terminal Multiplexers & Session Managers
 
