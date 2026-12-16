@@ -320,6 +320,8 @@
 - [Catnip](https://github.com/wandb/catnip) — Self-hostable web service (W&B) running Claude Code in containerized worktree sandboxes, with a native iOS app *(drives Claude Code)*
 - [Sillage](https://github.com/MarlBurroW/sillage) - Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine; sessions that outlive the client, full-text search across conversations, an IDE panel (file explorer, editor, diffs, terminal), a board the agents read through its own MCP server, and an installable PWA. Single Docker container *(★ 5, MIT, drives Claude Code, Codex)*
 
+- [CADground](https://github.com/flatlogic/cadground) — Self-hosted 3D workspace that runs Claude Code and other coding agents to inspect scans, take measurements and edit CAD geometry
+
 ## Cloud & Hosted Control Planes
 
 *Hosted services that run agents in the cloud or provide managed control planes.*
