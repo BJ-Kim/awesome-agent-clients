@@ -299,6 +299,7 @@
 - [Claude Code Board](https://cc-board.cablate.com/) — Use Claude Code on Kanban WebUI *(★ 156, MIT, drives Claude Code)* 💤 dormant
 - [cdesktop](https://github.com/cdesktop-ai/cdesktop) — Open-source Claude Code Desktop alternative. Use any provider/model. Web UI for Claude Code, Codex, Gemini CLI, OpenCode, Hermes *(★ 143, Apache-2.0, drives Claude Code, Codex, Gemini CLI, Hermes, OpenCode)* 💤 dormant
 - [tlbx](https://github.com/tlbx-ai/tlbx) — Self-hosted terminal browser multiplexer for persistent shells and coding agents on Windows, macOS, and Linux *(★ 112, AGPL-3.0)*
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — Self-hosted control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub and Confluence, and every conversation, tool call, log and cost is recorded; runs Hermes and OpenClaw on your own Kubernetes cluster *(★ 118, Apache-2.0)*
 - [octoally](https://github.com/ai-genius-automations/octoally) — AI coding session orchestration dashboard — launch, monitor, and manage Claude Code sessions from a web UI *(★ 100, drives Claude Code)*
 - [ADHDev](https://github.com/vilmire/adhdev) — 🦦 ADHDev — Agent Dashboard Hub. Monitor & control AI coding agents from a single dashboard. Self-hosted, open-source *(★ 98, AGPL-3.0)*
 - [anyplane](https://github.com/OneCuriousLearner/anyplane) — Self-hosted, vendor-neutral control plane for your local coding agents (Claude Code & Codex). Run your agents, on any plane *(★ 98, MIT, drives Claude Code, Codex)*
