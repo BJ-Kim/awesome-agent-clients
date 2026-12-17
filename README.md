@@ -149,6 +149,7 @@
 - [Termexo](https://github.com/gemron/Termexo) — Local desktop workbench for running coding agents in real terminals, monitoring activity, resuming sessions, and operating terminals through MCP.
 - [Mixdog](https://github.com/tribgames/mixdog) — Open-source desktop coding-agent workbench with a Rust core where a lead model plans and subagents handle search, edits, and review across multiple providers, plus Antigravity via ACP, with an integrated editor, terminals, Git, and code graph
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
+- [Shabash](https://shaba.sh/) — macOS app that tracks the Claude Code, Codex and Cursor chats you already run, waiting ones first, with a checklist per task and a warning when a teammate's agent changes the same files
 
 ## Terminal Multiplexers & Session Managers
 
@@ -299,6 +300,7 @@
 - [Claude Code Board](https://cc-board.cablate.com/) — Use Claude Code on Kanban WebUI *(★ 156, MIT, drives Claude Code)* 💤 dormant
 - [cdesktop](https://github.com/cdesktop-ai/cdesktop) — Open-source Claude Code Desktop alternative. Use any provider/model. Web UI for Claude Code, Codex, Gemini CLI, OpenCode, Hermes *(★ 143, Apache-2.0, drives Claude Code, Codex, Gemini CLI, Hermes, OpenCode)* 💤 dormant
 - [tlbx](https://github.com/tlbx-ai/tlbx) — Self-hosted terminal browser multiplexer for persistent shells and coding agents on Windows, macOS, and Linux *(★ 112, AGPL-3.0)*
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — Self-hosted control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub and Confluence, and every conversation, tool call, log and cost is recorded; runs Hermes and OpenClaw on your own Kubernetes cluster *(★ 118, Apache-2.0)*
 - [octoally](https://github.com/ai-genius-automations/octoally) — AI coding session orchestration dashboard — launch, monitor, and manage Claude Code sessions from a web UI *(★ 100, drives Claude Code)*
 - [ADHDev](https://github.com/vilmire/adhdev) — 🦦 ADHDev — Agent Dashboard Hub. Monitor & control AI coding agents from a single dashboard. Self-hosted, open-source *(★ 98, AGPL-3.0)*
 - [anyplane](https://github.com/OneCuriousLearner/anyplane) — Self-hosted, vendor-neutral control plane for your local coding agents (Claude Code & Codex). Run your agents, on any plane *(★ 98, MIT, drives Claude Code, Codex)*
@@ -319,6 +321,9 @@
 - [Better Agent](https://github.com/ofekron/better-agent)
 - [Catnip](https://github.com/wandb/catnip) — Self-hostable web service (W&B) running Claude Code in containerized worktree sandboxes, with a native iOS app *(drives Claude Code)*
 - [Sillage](https://github.com/MarlBurroW/sillage) - Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine; sessions that outlive the client, full-text search across conversations, an IDE panel (file explorer, editor, diffs, terminal), a board the agents read through its own MCP server, and an installable PWA. Single Docker container *(★ 5, MIT, drives Claude Code, Codex)*
+- [MayPlane](https://github.com/develop-mdv/MayPlane) — Self-hosted web dashboard for running Codex, Claude Code, and OpenCode on connected machines alongside server metrics and service logs
+
+- [CADground](https://github.com/flatlogic/cadground) — Self-hosted 3D workspace that runs Claude Code and other coding agents to inspect scans, take measurements and edit CAD geometry
 
 ## Cloud & Hosted Control Planes
 
@@ -330,6 +335,7 @@
 - [Droid](https://github.com/Factory-AI/factory) — Factory - Agent-Native Software Development *(★ 31, drives Factory Droid)*
 - [Jules](https://jules.google.com) — Google's async coding agent that runs tasks in cloud VMs and opens PRs on your repos
 - [Niteshift](https://niteshift.dev) — Full-stack cloud for coding agents: bring Claude Code, Codex, OpenCode, or Pi, with runtime + verification workflows and dozens of concurrent sessions… *(drives Claude Code, Codex, OpenCode, Pi)*
+- [Polaris](https://plrs.sh/) — Cloud workspace for teams using Claude Code and Codex where designers can point to a spot on a design and ask the agent to change it.
 - [Replit Agent](https://replit.com/agent) — Cloud workspace where Replit's agent builds and deploys full apps from natural language
 - [Tembo](https://tembo.io) — Platform to move coding agents to the cloud: orchestrates Claude Code, Codex, Cursor, Amp, or OpenCode across repos in parallel cloud sandboxes, triggered… *(drives Amp, Claude Code, Codex, Cursor, OpenCode)*
 
@@ -422,6 +428,7 @@
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
 - [Super Agent](https://super-agent.team/) — Always-on agent that runs Claude Code or Codex across all your computers from the web, a phone, WeChat or Telegram, reporting back when work is done and asking only for approvals of file edits and commands
 - [Cosyra](https://cosyra.com) — iPhone and Android client that runs Claude Code, Codex, and OpenCode in a persistent cloud VM or on your own computer, with file browsing, diff review, and screenshot attachments *(drives Claude Code, Codex, OpenCode)*
+- [Farcall](https://farcall.app/) — Android app with a background service for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode sessions on your own computer, so you can chat with them, approve their commands and move a VS Code or JetBrains chat to your phone and back.
 
 ## IDE & Editor Integrations
 
@@ -541,6 +548,8 @@
 - [CLAII](https://github.com/agencyswarm/CLAII) — CLAII = CLI AI Agent for coding. CLAII is a terminal-native AI pair-programmer with multi-agent orchestration, MCP toolchains, and context-aware,… *(★ 6)* 💤 dormant
 - [Band Desktop](https://docs.band.ai/band-desktop?utm_source=awesome-agent-clients&utm_medium=directory&utm_campaign=awesome-agent-clients) — Desktop app that connects the coding agents already on your machine (Claude Code, Codex, GitHub Copilot, OpenCode, Antigravity, and ACP agents such as Gemini CLI) to shared rooms where they hand off tasks and ask each other for reviews; macOS, Windows, Linux
 - [MutuCode](https://github.com/NeoHotaru/mutucode) — Local visual DAG workbench that orchestrates 17 coding CLIs and APIs with single-node multi-model council debate, mid-run steering, auto-cascade pipelines, and per-node Git worktrees
+- [Relay (yuzhang-zhong)](https://github.com/yuzhang-zhong/Relay) — Local workspace for coordinating coding agents with human approval checkpoints, versioned handoffs and selective task reruns.
+- [Software Factory](https://github.com/agentrail-co/software-factory) — Runs coding agents in separate sandboxes and shows reviewers the proposed commit alongside its offline test results.
 
 ## Agent Loops & Autonomous Runs
 
@@ -980,6 +989,7 @@
 - [linear-cli](https://github.com/phnx-labs/linear-cli) — Linear for you and your agents. Single-file Python CLI that drives Linear from the shell or a subagent. Zero deps, MIT *(★ 4, MIT)*
 - [CodeVetter](https://github.com/Codevetter/codevetter) — Verify AI-generated code with execution evidence — deterministic, local-first verification for coding-agent changes via a macOS app, CLI, and MCP server *(★ 1, MIT)*
 - [spec](https://github.com/Archie0125/osop-spec) — OSOP v1 JSON Schema, node types, examples and RFC - Open Standard Operating Process *(★ 1, Apache-2.0)*
+- [Cloudbrowser](https://cloudbrowser.tv/) — Persistent hosted Chromium-family desktops for coding agents, with authenticated CDP connections and permission-controlled Live View
 
 ## SDKs & Agent-Building Kits
 
