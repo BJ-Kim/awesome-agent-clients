@@ -320,6 +320,7 @@
 - [Better Agent](https://github.com/ofekron/better-agent)
 - [Catnip](https://github.com/wandb/catnip) — Self-hostable web service (W&B) running Claude Code in containerized worktree sandboxes, with a native iOS app *(drives Claude Code)*
 - [Sillage](https://github.com/MarlBurroW/sillage) - Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine; sessions that outlive the client, full-text search across conversations, an IDE panel (file explorer, editor, diffs, terminal), a board the agents read through its own MCP server, and an installable PWA. Single Docker container *(★ 5, MIT, drives Claude Code, Codex)*
+- [MayPlane](https://github.com/develop-mdv/MayPlane) — Self-hosted web dashboard for running Codex, Claude Code, and OpenCode on connected machines alongside server metrics and service logs
 
 - [CADground](https://github.com/flatlogic/cadground) — Self-hosted 3D workspace that runs Claude Code and other coding agents to inspect scans, take measurements and edit CAD geometry
 
