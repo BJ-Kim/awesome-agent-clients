@@ -546,6 +546,7 @@
 - [CLAII](https://github.com/agencyswarm/CLAII) — CLAII = CLI AI Agent for coding. CLAII is a terminal-native AI pair-programmer with multi-agent orchestration, MCP toolchains, and context-aware,… *(★ 6)* 💤 dormant
 - [Band Desktop](https://docs.band.ai/band-desktop?utm_source=awesome-agent-clients&utm_medium=directory&utm_campaign=awesome-agent-clients) — Desktop app that connects the coding agents already on your machine (Claude Code, Codex, GitHub Copilot, OpenCode, Antigravity, and ACP agents such as Gemini CLI) to shared rooms where they hand off tasks and ask each other for reviews; macOS, Windows, Linux
 - [MutuCode](https://github.com/NeoHotaru/mutucode) — Local visual DAG workbench that orchestrates 17 coding CLIs and APIs with single-node multi-model council debate, mid-run steering, auto-cascade pipelines, and per-node Git worktrees
+- [Relay (yuzhang-zhong)](https://github.com/yuzhang-zhong/Relay) — Local workspace for coordinating coding agents with human approval checkpoints, versioned handoffs and selective task reruns.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs coding agents in separate sandboxes and shows reviewers the proposed commit alongside its offline test results.
 
 ## Agent Loops & Autonomous Runs
