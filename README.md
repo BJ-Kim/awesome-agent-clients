@@ -759,6 +759,7 @@
 - [termagitchi](https://github.com/TevvvB/termagitchi) — A creature for every git worktree, living in your coding agent's status line. Deterministic species, rarity bands, and one view across every live session *(★ 18, MIT)*
 - [llm-panel](https://github.com/musharna/llm-panel) — Ask several LLMs independently, read every answer in full — parallel judges, anonymized rebuttal round, cost accounting, and a measured recall benchmark *(★ 1, MIT)*
 - [Agent Notifications](https://github.com/777genius/agent-notifications) — Desktop task and attention notifications for Claude Code, Codex CLI, OpenCode, Gemini CLI, Cursor CLI, and Qoder on macOS, Linux, and Windows
+- [MacAwake](https://macawake.cc/) — macOS menu-bar utility that detects local Claude Code and Codex activity and can keep an Apple silicon Mac awake while tasks run, including with the lid closed in Pro.
 
 ## Model Routers & Account Managers
 
