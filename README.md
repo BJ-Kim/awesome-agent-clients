@@ -57,7 +57,7 @@
 - [automaker](https://automaker.app/) — Kanban dev studio where you describe features and watch agents implement them; adds Codex, Copilot, Cursor, Gemini, and OpenCode providers *(★ 3.2k, drives Codex, Copilot, Cursor, Gemini CLI, OpenCode)* 💤 dormant
 - [collaborator](https://github.com/collabs-inc/collab-public) — Collaborator is a place to create with agents *(★ 2.9k)*
 - [compozy](https://github.com/compozy/compozy) — An operating system for AI agents. Plug in the agent CLIs you already use (Claude Code, Codex, Gemini CLI, Cursor) and they become a team: they split the… *(★ 2.8k, MIT, drives Claude Code, Codex, Cursor, Gemini CLI)*
-- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) — CodeNomad: The command center that puts AI coding on steroids *(★ 2.6k, MIT, drives OpenCode)*
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) — Native Rust and Rune client for OpenCode V2 across desktop, WebAssembly, Android, and iOS with parallel projects, Git worktrees, multi-agent Missions, Files/Git review, and paired HTTPS remote access *(★ 2.6k, MIT, drives OpenCode)*
 - [Agency Orchestrator](https://github.com/jnMetaCode/agency-orchestrator) — 🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id/ar) · zero-code… *(★ 2.3k, Apache-2.0, drives Claude Code, Codex, Copilot, Gemini CLI)*
 - [Zeron](https://github.com/zeronsh/zeron) — A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents *(★ 2.2k, MIT, drives Claude Code, Codex, Cursor, Grok, Hermes, Pi)*
 - [open-cowork](https://github.com/OpenCoworkAI/open-cowork) — Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support,… *(★ 2.2k, MIT, drives Claude Code)*
@@ -150,6 +150,7 @@
 - [Mixdog](https://github.com/tribgames/mixdog) — Open-source desktop coding-agent workbench with a Rust core where a lead model plans and subagents handle search, edits, and review across multiple providers, plus Antigravity via ACP, with an integrated editor, terminals, Git, and code graph
 - [WorkStep](https://github.com/xzregg/workstep) — Desktop workspace that runs Codex and Claude Code in reusable development workflows and passes artifacts between implementation and review steps
 - [Shabash](https://shaba.sh/) — macOS app that tracks the Claude Code, Codex and Cursor chats you already run, waiting ones first, with a checklist per task and a warning when a teammate's agent changes the same files
+- [Piⁿ](https://github.com/zhexusun10/Pi-n) — Local-first desktop workbench that puts diffs and a terminal beside a Pi session and can run several Pi agents in parallel on a task graph.
 
 ## Terminal Multiplexers & Session Managers
 
@@ -335,6 +336,7 @@
 - [Droid](https://github.com/Factory-AI/factory) — Factory - Agent-Native Software Development *(★ 31, drives Factory Droid)*
 - [Jules](https://jules.google.com) — Google's async coding agent that runs tasks in cloud VMs and opens PRs on your repos
 - [Niteshift](https://niteshift.dev) — Full-stack cloud for coding agents: bring Claude Code, Codex, OpenCode, or Pi, with runtime + verification workflows and dozens of concurrent sessions… *(drives Claude Code, Codex, OpenCode, Pi)*
+- [Podway](https://podway.io) — Always-on cloud machine that runs Claude Code or Codex, so sessions keep going when the laptop sleeps and can be steered from the Claude mobile app via Remote Control
 - [Polaris](https://plrs.sh/) — Cloud workspace for teams using Claude Code and Codex where designers can point to a spot on a design and ask the agent to change it.
 - [Replit Agent](https://replit.com/agent) — Cloud workspace where Replit's agent builds and deploys full apps from natural language
 - [Tembo](https://tembo.io) — Platform to move coding agents to the cloud: orchestrates Claude Code, Codex, Cursor, Amp, or OpenCode across repos in parallel cloud sandboxes, triggered… *(drives Amp, Claude Code, Codex, Cursor, OpenCode)*
@@ -423,13 +425,14 @@
 - [Duet](https://duet.so) — Runs Claude Code on a persistent, always-on cloud server (sessions survive for days), controllable from your phone, with scheduling and a team channel interface *(drives Claude Code)*
 - [Telegram Agent](https://github.com/bugraskl/telegram-agent) — Resume saved Codex and Claude Code sessions on Windows from a private Telegram chat with session history and per-task confirmation.
 - [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) — Runs Claude Code and Codex on your own computer for remote use through the Conduit app, with end-to-end encryption and optional local speech (open bridge; proprietary app and cloud).
+- [Agent Hub by Permact](https://bj-kim.github.io/agent-hub-releases/) — Mac app for directing local Codex and Claude Code agents from Slack, Discord or Telegram through a project manager or by mentioning an agent by name.
 - [Pontia](https://github.com/anthod0/pontia) — Open-source remote control for Claude Code, Codex, Grok Build, Kiro, Antigravity, Pi, and ACP agents running on your own devices, featuring a Lead Bot that coordinates Helpers via Agent Profiles, end-to-end encryption, and self-hosted browser access from desktop or mobile
 - [Mobile SSH](https://mobile-ssh.github.io/) — Android and iOS (TestFlight beta) SSH client for interacting with remote Claude Code and Codex sessions, with multiplexer controls and an Android conversation view
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for Claude Code, Codex and pi that keeps sessions on local and SSH hosts and sends desktop and Android notifications when an agent needs input.
 - [Super Agent](https://super-agent.team/) — Always-on agent that runs Claude Code or Codex across all your computers from the web, a phone, WeChat or Telegram, reporting back when work is done and asking only for approvals of file edits and commands
 - [Cosyra](https://cosyra.com) — iPhone and Android client that runs Claude Code, Codex, and OpenCode in a persistent cloud VM or on your own computer, with file browsing, diff review, and screenshot attachments *(drives Claude Code, Codex, OpenCode)*
 - [Farcall](https://farcall.app/) — Android app with a background service for macOS, Windows and Linux that runs Claude Code, Codex and OpenCode sessions on your own computer, so you can chat with them, approve their commands and move a VS Code or JetBrains chat to your phone and back.
-- [Agent Hub by Permact](https://bj-kim.github.io/agent-hub-releases/) — Mac app for directing local Codex and Claude Code agents from Slack, Discord or Telegram through a project manager or by mentioning an agent by name.
+- [Kimi Code Mobile](https://github.com/huan0111/kimi-code-mobile) — Unofficial Android client for Kimi Code Desktop that groups sessions by project and lets you monitor tasks, approve requests, and continue conversations from your phone.
 
 ## IDE & Editor Integrations
 
